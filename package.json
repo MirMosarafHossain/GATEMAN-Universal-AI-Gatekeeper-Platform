@@ -1,0 +1,14 @@
+{
+  "name": "gateman-universal-ai-gatekeeper-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GATEMAN local development starter and architecture workspace",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node apps/server/server.js",
+    "dev": "node --watch apps/server/server.js",
+    "test": "node --test",
+    "check": "node --check apps/server/server.js && node --test"
+  }
+}

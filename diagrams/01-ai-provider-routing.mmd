@@ -1,0 +1,16 @@
+flowchart TD
+  A["GATEMAN Backend Task"] --> B["Central AI Router"]
+  B --> C{"Task Type"}
+  C -->|Conversation / Copilot| D["OpenAI Adapter"]
+  C -->|Visual / Multimodal| E["Gemini Adapter"]
+  C -->|Indian-language Speech| F["Sarvam Adapter"]
+  C -->|Supported Offline Task| G["Self-hosted Model Adapter"]
+  D --> H["Response Normalization"]
+  E --> H
+  F --> H
+  G --> H
+  H --> I["Evidence / Schema / Policy Validation"]
+  I --> J["Authorized Backend Service"]
+  J --> K["Deterministic Access Policy Engine"]
+  K --> L["Independent Safety MCU"]
+  L --> M["Physical Controller"]

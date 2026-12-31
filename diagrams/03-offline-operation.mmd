@@ -1,0 +1,12 @@
+flowchart TD
+  A["Internet / Cloud Failure"] --> B["Site Edge Node"]
+  B --> C["Validate cached signed policy and credential"]
+  C --> D{"Credential valid and lease current?"}
+  D -->|No| E["Deny / Manual Guard Review"]
+  D -->|Yes| F["Local Deterministic Policy"]
+  F --> G["Independent Safety MCU"]
+  G --> H["Physical safety checks"]
+  H --> I["Supported local device action"]
+  B --> J["Queue events locally"]
+  J --> K["Cloud restored"]
+  K --> L["Ordered authenticated sync"]

@@ -1,0 +1,11 @@
+services:
+  gateman-starter:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+    restart: unless-stopped
+# Database, cache, queues and production services are intentionally not wired in this starter.
+# Add them only with approved migrations, secrets and security configuration.

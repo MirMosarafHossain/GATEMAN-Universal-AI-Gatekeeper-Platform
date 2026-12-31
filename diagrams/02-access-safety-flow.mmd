@@ -1,0 +1,15 @@
+flowchart TD
+  A["Visitor / Resident Request"] --> B["Doorbell / App / Credential"]
+  B --> C["AI Intent Interpretation (optional)"]
+  C --> D["Deterministic Access Policy Engine"]
+  D --> E{"Authorized, in scope, explicit intent?"}
+  E -->|No| F["Deny / Human Review / Audit"]
+  E -->|Yes| G["Signed Short-lived Command"]
+  G --> H["Site Edge Node"]
+  H --> I["Independent Safety MCU"]
+  I --> J{"Physical safety inputs clear?"}
+  J -->|No| K["Block / Stop / Reverse per controller"]
+  J -->|Yes| L["Isolated Controller Interface"]
+  L --> M["Gate / Lock"]
+  M --> N["Physical Telemetry"]
+  N --> O["Update UI and Audit"]
