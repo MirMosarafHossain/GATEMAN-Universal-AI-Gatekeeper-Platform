@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GATEMAN — Laptop + GitHub Development Starter
 
 **Release:** 0.2.0 starter scaffold  
@@ -53,3 +54,7 @@ Never connect this starter directly to a live gate or lock. AI must not directly
 ## Documentation
 
 Start with `PROJECT_CONTEXT.md`, `PROJECT_STATUS.md`, `docs/00-12-PROBLEM-RESOLUTION.md`, and `docs/deep-specs/`. Open decisions are listed in `docs/deep-specs/11-open-decisions-register.md`.
+=======
+# GATEMAN-Universal-AI-Gatekeeper-Platform
+GATEMAN is a Universal AI Gatekeeper Platform for smart access control, AI visitor management, security monitoring, family management, gate and lock automation, vehicle recognition, and parcel management, powered by cloud AI, edge computing, and independent hardware safety.
+>>>>>>> eb0077f422a2388091eac0af8247e15e31e812e2
